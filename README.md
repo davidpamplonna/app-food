@@ -1,50 +1,45 @@
-# Welcome to your Expo app 👋
+# App Food
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile para exibir restaurantes e comidas em destaque, desenvolvido com Expo, React Native, NativeWind e TailwindCSS.
 
-## Get started
+## Funcionalidades
 
-1. Install dependencies
+- Listagem de restaurantes famosos
+- Listagem de comidas em alta
+- Busca de comidas
+- Banners promocionais
+- Interface responsiva e estilizada com TailwindCSS via NativeWind
 
-   ```bash
+## Estrutura do Projeto
+
+- `src/app/`: Arquivos de rotas e páginas principais
+- `src/components/`: Componentes reutilizáveis (Header, Banner, Search, Section, Trending, Restaurants, RestaurantsList)
+- `src/styles/`: Estilos globais
+- `assets/images/`: Imagens utilizadas no app
+- `db.json`: Mock de dados para restaurantes e comidas
+
+## Tecnologias Utilizadas
+
+- [Expo](https://expo.dev/)
+- [React Native](https://reactnative.dev/)
+- [NativeWind](https://www.nativewind.dev/)
+- [TailwindCSS](https://tailwindcss.com/)
+- [expo-router](https://expo.github.io/router/)
+- [json-server](https://github.com/typicode/json-server) (mock de API)
+
+## Como rodar o projeto
+
+1. Instale as dependências:
+   ```sh
    npm install
    ```
 
-2. Start the app
-
-   ```bash
-   npx expo start
+2. Inicie o servidor de dados (mock):
+   ```sh
+   npx json-server --watch db.json --port 3000
    ```
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+3. Inicie o app:
+   ```sh
+   npx expo start
+   `
